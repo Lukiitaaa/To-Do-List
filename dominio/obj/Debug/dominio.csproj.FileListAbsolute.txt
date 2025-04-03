@@ -1,0 +1,6 @@
+C:\Users\Luka\source\repos\TODO-LIST APP\dominio\bin\Debug\dominio.dll
+C:\Users\Luka\source\repos\TODO-LIST APP\dominio\bin\Debug\dominio.pdb
+C:\Users\Luka\source\repos\TODO-LIST APP\dominio\obj\Debug\dominio.csproj.AssemblyReference.cache
+C:\Users\Luka\source\repos\TODO-LIST APP\dominio\obj\Debug\dominio.csproj.CoreCompileInputs.cache
+C:\Users\Luka\source\repos\TODO-LIST APP\dominio\obj\Debug\dominio.dll
+C:\Users\Luka\source\repos\TODO-LIST APP\dominio\obj\Debug\dominio.pdb

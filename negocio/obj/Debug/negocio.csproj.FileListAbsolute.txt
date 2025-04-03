@@ -1,0 +1,9 @@
+C:\Users\Luka\source\repos\TODO-LIST APP\negocio\bin\Debug\negocio.dll
+C:\Users\Luka\source\repos\TODO-LIST APP\negocio\bin\Debug\negocio.pdb
+C:\Users\Luka\source\repos\TODO-LIST APP\negocio\bin\Debug\dominio.dll
+C:\Users\Luka\source\repos\TODO-LIST APP\negocio\bin\Debug\dominio.pdb
+C:\Users\Luka\source\repos\TODO-LIST APP\negocio\obj\Debug\negocio.csproj.AssemblyReference.cache
+C:\Users\Luka\source\repos\TODO-LIST APP\negocio\obj\Debug\negocio.csproj.CoreCompileInputs.cache
+C:\Users\Luka\source\repos\TODO-LIST APP\negocio\obj\Debug\negocio.csproj.Up2Date
+C:\Users\Luka\source\repos\TODO-LIST APP\negocio\obj\Debug\negocio.dll
+C:\Users\Luka\source\repos\TODO-LIST APP\negocio\obj\Debug\negocio.pdb

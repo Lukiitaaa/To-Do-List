@@ -1,0 +1,36 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TODO-LIST APP", "TODO-LIST APP\TODO-LIST APP.csproj", "{EB856C54-812C-4601-8468-685291077B34}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "dominio", "dominio\dominio.csproj", "{E5F2EC0C-CF08-464C-A98D-0F503E0958CD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "negocio", "negocio\negocio.csproj", "{B8309523-79C5-4FBA-A8E2-2B586E8C73DE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EB856C54-812C-4601-8468-685291077B34}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EB856C54-812C-4601-8468-685291077B34}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EB856C54-812C-4601-8468-685291077B34}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EB856C54-812C-4601-8468-685291077B34}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E5F2EC0C-CF08-464C-A98D-0F503E0958CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5F2EC0C-CF08-464C-A98D-0F503E0958CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5F2EC0C-CF08-464C-A98D-0F503E0958CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5F2EC0C-CF08-464C-A98D-0F503E0958CD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B8309523-79C5-4FBA-A8E2-2B586E8C73DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B8309523-79C5-4FBA-A8E2-2B586E8C73DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B8309523-79C5-4FBA-A8E2-2B586E8C73DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B8309523-79C5-4FBA-A8E2-2B586E8C73DE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {12B514D4-91AE-4E11-9E2F-559ED82F3682}
+	EndGlobalSection
+EndGlobal
